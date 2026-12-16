@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact us — LootDrop</title>
+<meta name="description" content="Email LootDrop or chat with Dottie, the site assistant, about delivery, payments and orders.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322114F'/%3E%3Crect x='8' y='9' width='16' height='14' rx='3' fill='%23FFE14D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="contact">
+<div id="site-nav"></div>
+
+<main class="page">
+  <div class="container">
+
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">We are here</span>
+        <h1 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Contact us</h1>
+        <p>Two ways to reach us. Pick the one that fits your problem.</p>
+      </div>
+      <span class="pill">Replies in 1 working day</span>
+    </div>
+
+    <section class="section">
+      <div class="contact-cards">
+        <article class="contact-card glass">
+          <div class="ico" id="mailIco"></div>
+          <h3>Email us</h3>
+          <p>Best for missing orders, refunds and account problems. Include your order ID and the game name.</p>
+          <a class="act" href="mailto:hello@lootdrop.ph">hello@lootdrop.ph
+            <span style="color:var(--faint)" id="copyHint">· copy</span>
+          </a>
+          <button class="btn btn-glass btn-sm" id="copyEmail" style="align-self:flex-start;margin-top:6px">Copy email address</button>
+        </article>
+        <article class="contact-card glass" role="button" tabindex="0" data-open-chat>
+          <div class="ico" id="chatIco"></div>
+          <h3>Chat with us</h3>
+          <p>Ask Dottie about delivery, QR codes, membership, points or how the site works. It answers at once.</p>
+          <span class="act">Open the chat window</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Before you write</span>
+          <h2 style="font-size:clamp(1.3rem,2.2vw,1.8rem);margin-bottom:16px">Quick answers</h2>
+          <div class="faq" id="faq">
+            <details open><summary>How long does delivery take?</summary><p>One to five minutes for most orders. It can reach 30 minutes at peak. Message us with the order ID if an hour passes.</p></details>
+            <details><summary>What if I typed the wrong in-game name?</summary><p>Contact us right away with the order ID. We can resend only if the coins have not landed on the other account yet.</p></details>
+            <details><summary>Which banks can I use?</summary><p>GCash, Maya, GrabPay, BPI, BDO and UnionBank. You pay inside your own bank app with a QR made for that payment.</p></details>
+            <details><summary>Do I need an account to check out?</summary><p>Yes. Sign up or log in at checkout. Your cart is kept while you do.</p></details>
+          </div>
+        </div>
+        <div class="glass panel">
+          <span class="eyebrow">Support hours</span>
+          <h3 style="margin-bottom:12px">Dottie is always awake</h3>
+          <div class="sum-line"><span>Chat assistant</span><b>24 / 7</b></div>
+          <div class="sum-line"><span>Human email</span><b>9am – 6pm, Mon to Fri</b></div>
+          <div class="sum-line"><span>Average first reply</span><b>Under 1 day</b></div>
+          <div class="divider"></div>
+          <p class="tiny faint" style="margin:0">This is a student project. The chat assistant is a scripted demo, and no real support team stands behind the address.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<!-- chat window -->
+<section class="chat-panel glass" id="chatPanel" aria-label="Chat with LootDrop support">
+  <header class="chat-head">
+    <span class="avatar">D</span>
+    <div class="chat-title"><b>Dottie · LootDrop helper</b><span>Online now</span></div>
+    <button class="icon-btn" data-close-chat aria-label="Close chat" style="margin-left:auto;width:36px;height:36px" id="chatClose"></button>
+  </header>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="chat-chips" id="chatChips"></div>
+  <form class="chat-form" id="chatForm">
+    <input class="input" id="chatInput" placeholder="Ask about delivery, payment, points…" autocomplete="off" aria-label="Chat message">
+    <button class="chat-send" type="submit" aria-label="Send message" id="chatSend"></button>
+  </form>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/sounds.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script src="js/chat.js"></script>
+<script>
+  document.getElementById('mailIco').innerHTML = uiIcon('mail');
+  document.getElementById('chatIco').innerHTML = uiIcon('chat');
+  document.getElementById('chatClose').innerHTML = uiIcon('close');
+  document.getElementById('chatSend').innerHTML = uiIcon('send');
+
+  document.getElementById('copyEmail').addEventListener('click', function(){
+    var mail = 'hello@lootdrop.ph';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){ toast('Email copied', 'ok'); Sound.play('confirm'); });
+    } else {
+      toast(mail, 'ok');
+    }
+  });
+</script>
+</body>
+</html>

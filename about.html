@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About us — LootDrop</title>
+<meta name="description" content="Why LootDrop exists, how the demo works, and what is real and what is not.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322114F'/%3E%3Crect x='8' y='9' width='16' height='14' rx='3' fill='%23FFE14D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="about">
+<div id="site-nav"></div>
+
+<main class="page">
+  <div class="container">
+
+    <section class="about-hero split">
+      <div>
+        <span class="eyebrow">About LootDrop</span>
+        <h1>We make the top-up part <span style="color:var(--yellow)">simple</span>.</h1>
+        <p class="lede">LootDrop started as a small idea: buying game credits should not feel like a maze. One search, clear prices, a real receipt, and your coins in minutes. This build is a class project, and the whole store is a working demo.</p>
+      </div>
+      <div class="drop-stage" aria-hidden="true">
+        <div class="drop-orbit"><div class="drop-ring"></div><div class="drop-3d" id="aboutLogo"></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid grid-3">
+        <article class="value glass">
+          <h3>Honest listings</h3>
+          <p>Every card shows the real price, the old price and the member price. Descriptions say what the game is, not just what it sells.</p>
+        </article>
+        <article class="value glass">
+          <h3>One cart, many games</h3>
+          <p>Add items from any game. We group them by game, because each game needs its own account name and its own payment.</p>
+        </article>
+        <article class="value glass">
+          <h3>Answers that arrive</h3>
+          <p>The chat helper knows the site and replies at once. A human email is there for the cases a script cannot solve.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="split">
+        <div class="glass panel">
+          <span class="eyebrow">How an order works</span>
+          <h2 style="font-size:1.4rem;margin-bottom:14px">Four steps, no surprises</h2>
+          <div class="stack">
+            <div class="order"><div class="order-head"><b>1 · Pick your game</b><span class="tag tag-skin">Search</span></div><div class="order-line"><span>Search, filter by genre, or browse the deals page.</span></div></div>
+            <div class="order"><div class="order-head"><b>2 · Build the cart</b><span class="tag tag-skin">Cart</span></div><div class="order-line"><span>Items group by game. Change amounts or save them for later.</span></div></div>
+            <div class="order"><div class="order-head"><b>3 · Enter the in-game name</b><span class="tag tag-limit">Checkout</span></div><div class="order-line"><span>One game per payment, so the name always matches the order.</span></div></div>
+            <div class="order" style="margin-bottom:0"><div class="order-head"><b>4 · Scan and confirm</b><span class="tag tag-sale">Payment</span></div><div class="order-line"><span>Pick a bank, scan your own QR, then press “I have paid”.</span></div></div>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">The team</span>
+          <h2 style="font-size:1.4rem;margin-bottom:16px">Small on purpose</h2>
+          <div class="stack">
+            <div class="member-card glass"><span class="avatar">A</span><div><b>Ana</b><div class="tiny faint">Catalog and game write-ups</div></div></div>
+            <div class="member-card glass"><span class="avatar">R</span><div><b>Renz</b><div class="tiny faint">Front end and the glass system</div></div></div>
+            <div class="member-card glass"><span class="avatar">J</span><div><b>Jules</b><div class="tiny faint">Payments flow and support chat</div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="project">
+      <div class="glass panel">
+        <span class="eyebrow">Project notes</span>
+        <h2 style="font-size:1.3rem;margin-bottom:10px">What is real in this build</h2>
+        <div class="grid grid-2" style="margin-top:16px">
+          <div>
+            <h3 style="font-size:.95rem;margin-bottom:8px;color:var(--mint)">Real</h3>
+            <ul class="stack" style="gap:7px">
+              <li class="small muted">Every layout, animation and interaction, written in HTML, CSS and JavaScript only.</li>
+              <li class="small muted">Accounts, cart, orders, points and reviews saved in your browser.</li>
+              <li class="small muted">The game links open the official stores and sites.</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="font-size:.95rem;margin-bottom:8px;color:var(--coral)">Simulated</h3>
+            <ul class="stack" style="gap:7px">
+              <li class="small muted">Payments and QR codes. No money moves, and no bank is contacted.</li>
+              <li class="small muted">Prices, stock, discounts and reviews. All made up for the demo.</li>
+              <li class="small muted">The support assistant. It is a script, not a live AI.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <p class="tiny faint" style="margin:0">LootDrop is not connected to any game publisher. Game names are used only to describe the products in this student project.</p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/sounds.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script>
+  document.getElementById('aboutLogo').innerHTML = logoMark();
+</script>
+</body>
+</html>

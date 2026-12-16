@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deals — LootDrop</title>
+<meta name="description" content="Every discounted item across the LootDrop catalog, biggest cut first, with a live countdown.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322114F'/%3E%3Crect x='8' y='9' width='16' height='14' rx='3' fill='%23FFE14D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="deals">
+<div id="site-nav"></div>
+
+<main class="page">
+  <div class="container">
+
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Price cuts</span>
+        <h1 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Deals today</h1>
+        <p>Every discounted item in the store, biggest cut first. Member-only deals carry a lock until you join.</p>
+      </div>
+      <span class="pill" id="dealCount">0 live deals</span>
+    </div>
+
+    <div class="banner">
+      <div>
+        <span class="eyebrow" style="margin-bottom:6px">Daily reset</span>
+        <h2 style="font-size:clamp(1.2rem,2.2vw,1.7rem)">These prices end at midnight</h2>
+        <p class="muted small" style="margin:5px 0 0">New cuts land each day. Cart prices follow the deal price while it lasts.</p>
+      </div>
+      <div class="countdown" id="dealCountdown"></div>
+    </div>
+
+    <div class="grid grid-4" id="dealGrid"></div>
+
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/sounds.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script src="js/deals.js"></script>
+</body>
+</html>

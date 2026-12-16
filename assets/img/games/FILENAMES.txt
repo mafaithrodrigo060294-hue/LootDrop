@@ -1,0 +1,24 @@
+Valorant -> valorant.jpg
+Genshin Impact -> genshin.jpg
+Mobile Legends: Bang Bang -> mlbb.jpg
+PUBG Mobile -> pubgm.jpg
+League of Legends: Wild Rift -> wildrift.jpg
+Roblox -> roblox.jpg
+Call of Duty: Mobile -> codm.jpg
+Free Fire -> freefire.jpg
+Honkai: Star Rail -> hsr.jpg
+Steam Wallet -> steam.jpg
+Minecraft -> minecraft.jpg
+Apex Legends -> apex.jpg
+Fortnite -> fortnite.jpg
+Overwatch 2 -> overwatch.jpg
+League of Legends -> lol.jpg
+Arena of Valor -> aov.jpg
+Dota 2 -> dota2.jpg
+Rainbow Six Siege -> r6.jpg
+Clash of Clans -> coc.jpg
+Clash Royale -> cr.jpg
+Zenless Zone Zero -> zzz.jpg
+Wuthering Waves -> wuwa.jpg
+GTA Online -> gtav.jpg
+Marvel Rivals -> marvelrivals.jpg

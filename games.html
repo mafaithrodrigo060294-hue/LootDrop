@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All games — LootDrop</title>
+<meta name="description" content="Search 24 games and filter by genre, skins, currency, limited edition and discounts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322114F'/%3E%3Crect x='8' y='9' width='16' height='14' rx='3' fill='%23FFE14D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="games">
+<div id="site-nav"></div>
+
+<main class="page">
+  <div class="container">
+
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">The catalog</span>
+        <h1 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Find your game</h1>
+        <p>Search by game or item name. Mix up to three genres, then add a tag if you want skins, currency, limited drops or discounts.</p>
+      </div>
+      <div class="pill" id="resultsCount">24 games</div>
+    </div>
+
+    <section class="toolbar glass" aria-label="Search and filters">
+      <div class="toolbar-row">
+        <div class="search-wrap">
+          <span id="searchIcon"></span>
+          <input class="input" id="searchInput" type="search" placeholder="Search games or items, like “diamond” or “battle pass”" aria-label="Search games and items">
+        </div>
+        <select class="select" id="sortSelect" aria-label="Sort results" style="width:auto;min-width:190px">
+          <option value="popular">Most items</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="discount">Biggest discount</option>
+          <option value="name">Name A–Z</option>
+        </select>
+        <button class="btn btn-ghost btn-sm" id="clearFilters">Clear all</button>
+      </div>
+
+      <div class="filter-block">
+        <div class="filter-label"><span>Genres · pick up to three</span><span id="genreCount">0 of 3 picked</span></div>
+        <div class="chip-row" id="genreChips"></div>
+      </div>
+
+      <div class="filter-block">
+        <div class="filter-label"><span>What are you after?</span></div>
+        <div class="chip-row" id="tagChips"></div>
+      </div>
+    </section>
+
+    <div id="recentWrap" hidden>
+      <div class="filter-label"><span>Recently viewed</span></div>
+      <div class="scroll-x" id="recentRow" style="margin-bottom:26px"></div>
+    </div>
+
+    <div class="grid grid-4" id="gameGrid"></div>
+
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/sounds.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script src="js/games.js"></script>
+<script>
+  document.getElementById('searchIcon').innerHTML = UI_ICON.search;
+</script>
+</body>
+</html>

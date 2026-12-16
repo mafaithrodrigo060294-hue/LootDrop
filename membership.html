@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Membership — LootDrop Plus</title>
+<meta name="description" content="Join LootDrop Plus for 5% off every item, a monthly voucher and loyalty points.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322114F'/%3E%3Crect x='8' y='9' width='16' height='14' rx='3' fill='%23FFE14D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="membership">
+<div id="site-nav"></div>
+
+<main class="page">
+  <div class="container">
+
+    <header class="member-hero">
+      <span class="eyebrow" style="justify-content:center">LootDrop Plus</span>
+      <h1>Not a member yet?<br><span style="color:var(--yellow)">Join us.</span></h1>
+      <p class="lede" style="text-align:center">One small yearly fee, then every top-up gets cheaper. No game account name needed for the membership payment.</p>
+    </header>
+
+    <section class="section">
+      <div class="grid grid-3">
+        <article class="benefit glass">
+          <span class="bnum">BENEFIT 01</span>
+          <div class="feature-ico" id="b1"></div>
+          <h3>5% off, automatically</h3>
+          <p>Every item, every order, no coupon to type. The member price is already on the card before you add it to the cart.</p>
+        </article>
+        <article class="benefit glass">
+          <span class="bnum">BENEFIT 02</span>
+          <div class="feature-ico" id="b2"></div>
+          <h3>Monthly voucher drops</h3>
+          <p>A ₱100 voucher appears in your account each month. Tick it in the order summary at checkout.</p>
+        </article>
+        <article class="benefit glass">
+          <span class="bnum">BENEFIT 03</span>
+          <div class="feature-ico" id="b3"></div>
+          <h3>Loyalty points</h3>
+          <p>Earn 1 point per ₱20 paid. 100 points is ₱50 off. Claim them any time from your profile.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="memberArea"></section>
+
+    <section class="section">
+      <div class="glass panel">
+        <h2 style="font-size:1.2rem;margin-bottom:10px">Common questions</h2>
+        <div class="faq">
+          <details open><summary>Is the fee every month?</summary><p>No. ₱1,000 covers one full year from the day you join.</p></details>
+          <details><summary>Can I use the voucher on top of the 5%?</summary><p>Yes. The 5% comes off each item first, then the voucher and points come off the total.</p></details>
+          <details><summary>What happens when the year ends?</summary><p>Your badge and perks stop. Points stay on your account, and you can rejoin any time.</p></details>
+          <details><summary>How do I pay?</summary><p>Same as checkout: pick GCash, Maya, GrabPay, BPI, BDO or UnionBank, scan the QR, confirm. There is no in-game name field.</p></details>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/sounds.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script src="js/payment.js"></script>
+<script src="js/membership.js"></script>
+<script>
+  document.getElementById('b1').innerHTML = uiIcon('ticket');
+  document.getElementById('b2').innerHTML = uiIcon('gift');
+  document.getElementById('b3').innerHTML = uiIcon('trophy');
+</script>
+</body>
+</html>

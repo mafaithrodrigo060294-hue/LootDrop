@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in or sign up — LootDrop</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322114F'/%3E%3Crect x='8' y='9' width='16' height='14' rx='3' fill='%23FFE14D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="login">
+<div id="site-nav"></div>
+
+<main class="page">
+  <div class="container">
+    <div class="auth-wrap">
+
+      <aside class="auth-aside">
+        <span class="eyebrow">One account, every game</span>
+        <h1>Keep your orders<br>in one place.</h1>
+        <p class="lede">Sign in to check out, follow your receipts and collect loyalty points. Members get 5% off every item.</p>
+        <ul class="auth-benefits">
+          <li>
+            <span id="ab1"></span>
+            <span>Saved order history with the exact in-game name you used.</span>
+          </li>
+          <li>
+            <span id="ab2"></span>
+            <span>Points on every peso spent, plus a monthly member voucher.</span>
+          </li>
+          <li>
+            <span id="ab3"></span>
+            <span>Your cart stays here when you come back on another page.</span>
+          </li>
+        </ul>
+      </aside>
+
+      <section class="auth-card glass">
+        <div class="tabs" role="tablist">
+          <button class="tab on" data-mode="login" role="tab">Log in</button>
+          <button class="tab" data-mode="signup" role="tab">Sign up</button>
+        </div>
+
+        <h2 id="authTitle" style="font-size:1.4rem">Welcome back</h2>
+        <p class="small muted" id="authSub" style="margin:5px 0 20px">Log in to check out, see your orders and use member perks.</p>
+
+        <!-- log in -->
+        <form id="loginForm" novalidate>
+          <label class="field">
+            <span class="field-label">Account name</span>
+            <input class="input" id="loginName" autocomplete="username" placeholder="Your LootDrop name">
+          </label>
+          <label class="field">
+            <span class="field-label">Password</span>
+            <input class="input" id="loginPass" type="password" autocomplete="current-password" placeholder="Your password">
+          </label>
+          <div class="msg" id="loginMsg" role="alert"></div>
+          <button class="btn btn-primary btn-block" type="submit" style="margin-top:8px">Log in</button>
+          <p class="tiny faint" style="text-align:center;margin:14px 0 0">No account yet? Pick the Sign up tab above.</p>
+        </form>
+
+        <!-- sign up -->
+        <form id="signupForm" hidden novalidate>
+          <label class="field">
+            <span class="field-label">Email address</span>
+            <input class="input" id="suEmail" type="email" autocomplete="email" placeholder="you@example.com">
+          </label>
+          <label class="field">
+            <span class="field-label">Account name</span>
+            <input class="input" id="suName" autocomplete="off" placeholder="3–16 letters, numbers or _" maxlength="16">
+            <span class="msg" id="nameMsg" role="status">This is the name you log in with.</span>
+          </label>
+          <label class="field" style="margin-bottom:6px">
+            <span class="field-label">Password</span>
+            <input class="input" id="suPass" type="password" autocomplete="new-password" placeholder="8–10 characters">
+            <span class="msg" id="passMsg" role="alert"></span>
+          </label>
+          <ul class="check-list" id="passChecks" aria-label="Password rules"></ul>
+          <label class="field" style="margin-top:16px">
+            <span class="field-label">Confirm password</span>
+            <input class="input" id="suPass2" type="password" autocomplete="new-password" placeholder="Type it again">
+          </label>
+          <div class="msg" id="suMsg" role="alert"></div>
+          <button class="btn btn-primary btn-block" type="submit" style="margin-top:8px">Create account</button>
+          <p class="tiny faint" style="text-align:center;margin:12px 0 0">You are signed in right after sign up.</p>
+        </form>
+
+        <div class="demo-box">
+          <b>Demo accounts for your prof:</b><br>
+          PlayerOne · Demo@123 (non-member) <button class="link demo-fill" data-user="PlayerOne" data-pass="Demo@123" style="background:none;border:0;padding:0;cursor:pointer">fill</button><br>
+          LootQueen · Loot@2026 (member) <button class="link demo-fill" data-user="LootQueen" data-pass="Loot@2026" style="background:none;border:0;padding:0;cursor:pointer">fill</button>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/sounds.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script src="js/auth.js"></script>
+<script>
+  document.getElementById('ab1').innerHTML = uiIcon('receipt');
+  document.getElementById('ab2').innerHTML = uiIcon('ticket');
+  document.getElementById('ab3').innerHTML = uiIcon('cart');
+</script>
+</body>
+</html>

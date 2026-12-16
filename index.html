@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LootDrop — Game credits, skins and limited drops</title>
+<meta name="description" content="LootDrop is a demo store for game credits, bundles, skins and limited edition items. Instant delivery, PHP prices, honest listings.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322114F'/%3E%3Crect x='8' y='9' width='16' height='14' rx='3' fill='%23FFE14D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="home">
+<div id="site-nav"></div>
+
+<main class="page">
+  <div class="container">
+
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Your one-stop game shop</span>
+          <h1>LOOT<span class="grad">DROP</span><br>Game credits, without the wait.</h1>
+          <p class="lede">Buy currency, bundles, skins and limited drops for 24 games. Honest prices in pesos, delivery in minutes, and one clean cart for all of it.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="games.html">Browse games</a>
+            <a class="btn btn-glass" href="membership.html">Join LootDrop Plus</a>
+          </div>
+          <div class="hero-stats">
+            <div><b>24</b><span>games in stock</span></div>
+            <div><b>2 min</b><span>average delivery</span></div>
+            <div><b>6</b><span>payment banks</span></div>
+            <div><b>4.8</b><span>from 10 reviews</span></div>
+          </div>
+        </div>
+        <div class="drop-stage" aria-hidden="true">
+          <div class="drop-orbit">
+            <div class="drop-ring"></div>
+            <div class="drop-3d" id="heroLogo"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid grid-3">
+        <article class="feature glass">
+          <div class="feature-ico" id="f1"></div>
+          <h3>Delivery in minutes</h3>
+          <p>Most orders land in 1 to 5 minutes after payment. You get a receipt with the order ID, the game and the account name.</p>
+        </article>
+        <article class="feature glass">
+          <div class="feature-ico" id="f2"></div>
+          <h3>Prices you can check</h3>
+          <p>Every item shows its real price, the old price and the member price. No surprise fees at the last step.</p>
+        </article>
+        <article class="feature glass">
+          <div class="feature-ico" id="f3"></div>
+          <h3>Pay with your bank app</h3>
+          <p>GCash, Maya, GrabPay, BPI, BDO or UnionBank. Pick one, scan your own QR, and confirm in the app you already trust.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Straight from the games</span>
+          <h2>What you are buying into</h2>
+          <p>Ten stills from the titles in our catalog. Real screenshots go here in a live shop. For now these are placeholders.</p>
+        </div>
+        <a class="btn btn-glass btn-sm" href="games.html">See all games</a>
+      </div>
+      <div class="carousel" id="carousel">
+        <div class="carousel-track" id="carouselTrack"></div>
+        <button class="carousel-nav prev" id="carPrev" aria-label="Previous still"></button>
+        <button class="carousel-nav next" id="carNext" aria-label="Next still"></button>
+        <div class="carousel-dots" id="carDots"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Players say</span>
+          <h2>Reviews from the store</h2>
+          <p>Three of the latest. All ten are on the Reviews page.</p>
+        </div>
+        <a class="btn btn-glass btn-sm" href="reviews.html">Read all reviews</a>
+      </div>
+      <div class="grid grid-3" id="homeReviews"></div>
+    </section>
+
+    <section class="banner">
+      <div>
+        <span class="eyebrow" style="margin-bottom:6px">LootDrop Plus</span>
+        <h2 style="font-size:clamp(1.3rem,2.4vw,1.9rem)">5% off every item, all year.</h2>
+        <p class="muted small" style="margin:6px 0 0">₱1,000 a year. Monthly ₱100 voucher, loyalty points, and a gold badge on your profile.</p>
+      </div>
+      <a class="btn btn-primary" href="membership.html">Become a member</a>
+    </section>
+
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/sounds.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

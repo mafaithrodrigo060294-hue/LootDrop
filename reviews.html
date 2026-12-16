@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviews — LootDrop</title>
+<meta name="description" content="What players say about LootDrop, and a form to add your own review.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322114F'/%3E%3Crect x='8' y='9' width='16' height='14' rx='3' fill='%23FFE14D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="reviews">
+<div id="site-nav"></div>
+
+<main class="page">
+  <div class="container">
+
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Feedback</span>
+        <h1 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Reviews</h1>
+        <p>Ten players, ten orders, one honest summary. Add yours under the list.</p>
+      </div>
+      <span class="pill" id="reviewCount">10 reviews</span>
+    </div>
+
+    <div class="review-list" id="reviewList"></div>
+
+    <section class="section" style="margin-top:40px">
+      <div class="glass panel" style="max-width:720px">
+        <span class="eyebrow">Your turn</span>
+        <h2 style="font-size:1.35rem;margin-bottom:6px">Add a review</h2>
+        <p class="small muted">One review per browser in this demo. It shows at the top of the list.</p>
+
+        <form id="reviewForm" novalidate style="margin-top:18px">
+          <div class="grid grid-2">
+            <label class="field">
+              <span class="field-label">Your name</span>
+              <input class="input" id="revName" placeholder="Name shown on the review">
+            </label>
+            <label class="field">
+              <span class="field-label">Game you bought</span>
+              <select class="select" id="revGame"></select>
+            </label>
+          </div>
+
+          <div style="margin-bottom:16px">
+            <span class="field-label">Rating · <span id="starLabel">5 of 5</span></span>
+            <div class="star-picker" id="starPicker" role="group" aria-label="Star rating">
+              <button type="button" data-star="1"></button>
+              <button type="button" data-star="2"></button>
+              <button type="button" data-star="3"></button>
+              <button type="button" data-star="4"></button>
+              <button type="button" data-star="5"></button>
+            </div>
+          </div>
+
+          <label class="field">
+            <span class="field-label">Your review</span>
+            <textarea class="textarea" id="revText" placeholder="What did you buy, how fast did it arrive, and would you come back?" maxlength="400"></textarea>
+          </label>
+
+          <div class="msg" id="revMsg" role="alert"></div>
+          <button class="btn btn-primary" type="submit">Post review</button>
+        </form>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/sounds.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script src="js/reviews.js"></script>
+<script>
+  document.querySelectorAll('#starPicker button').forEach(function(b){
+    b.innerHTML = starIcon();
+  });
+</script>
+</body>
+</html>
