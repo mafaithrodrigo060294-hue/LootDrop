@@ -141,9 +141,12 @@ No frameworks, no build tools.
 
 ## Team
 
-- **Ana** — catalog and game write-ups
-- **Renz** — front end and the glass design system
-- **Jules** — payments flow and support chat
+- **Faith**
+- **Christine**
+- **Melvin**
+- **Kezlie**
+- **Shyme**
+- **Robert** 
 
 ## Disclaimer
 
